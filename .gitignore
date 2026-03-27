@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.egg-info/
+.eggs/
+
+# Local / generated (re-run task1.py to recreate)
+output.csv
+
+# Employer-provided brief (keep local; do not publish)
+assessment_brief*.docx
+
+# Editor
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Accidental duplicates from downloads
+customers (1).csv
+plans (1).csv

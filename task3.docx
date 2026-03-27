@@ -1,0 +1,37 @@
+# Task 3 — Email to Sanjay Mehta
+
+**Submit as `task3.docx` or `task3.pdf` per the brief** (copy the body below).
+
+## Subject
+
+Re: Last night’s `/shipments` errors — update, tracking docs, and ETA
+
+---
+
+## Email body
+
+Hi Sanjay,
+
+Thanks for sending this over, and I’m sorry for the disruption last night—especially having to key in around forty orders by hand. That’s not the experience we want you to have during a POC.
+
+**What happened**  
+Between about 11:00 p.m. and 2:00 a.m., `/shipments` was returning 500 errors because requests were timing out while a database migration ran longer than planned. Engineering has finished that work, performance is back to normal, and we’ve added monitoring so we catch this kind of issue earlier. **No shipment data was lost.**
+
+**What we’d suggest next time**  
+Once the service had recovered, retries would have gone through. If you see a short burst of 5xx responses again, a brief pause and retry is reasonable—and if it doesn’t clear quickly, please loop in support and we’ll escalate on our side.
+
+**Manual orders**  
+The orders your team entered manually will need to **remain manual**. We can’t safely backfill or merge them through the API after the fact without risking duplicates or conflicting shipment records. If it helps, I can share a simple reconciliation checklist so ops and finance stay aligned.
+
+**Tracking API**  
+Here are the tracking API docs: **[Insert Tracking API Docs Link]**
+
+**Delivery ETA in the response**  
+That isn’t available in the tracking payload today. It’s **on our product roadmap toward Q3**, but it isn’t confirmed yet—we’re still working through accuracy across carriers before we commit. I’ll keep you posted as that firms up.
+
+Happy to jump on a quick call if your team wants to walk through retries or the tracking fields.
+
+Best regards,  
+[Your Name]  
+Associate Solutions Engineer  
+[Company Name] | [Phone] | [Email]
